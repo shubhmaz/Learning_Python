@@ -1,0 +1,8 @@
+city_name = input('Enter the name of your city : \n')
+#Here the variable city_name stores the data for the name of the city inputted by the user. The \n places the curor on the next line for input for better visuals
+pet_name = input('Enter the name of your pet : \n')
+#Enters the name of the pet
+band_name  = city_name+" "+pet_name
+#Combines the two variables using concatenate
+print('The name of your band could be : '+band_name)
+#Displays the variable that stored the concatenated name of the two initial variables.
